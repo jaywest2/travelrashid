@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>travelrashid — гид и трансферы в Ташкенте, туры по Узбекистану</title>
-  <meta name="description" content="Рашид встретит вас в аэропорту Ташкента, отвезёт в отель в любое время суток и покажет горы, Самарканд, Бухару и Хиву. Говорит по-русски и по-английски." />
+  <meta name="description" content="Рашид встретит вас в аэропорту Ташкента, отвезёт в отель в любое время суток и покажет горы, Самарканд, Бухару и Хиву. Говорит по-русски и по-узбекски." />
   <meta name="theme-color" content="#0b1418" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  <link rel="preload" as="image" href="/assets/img/hero-registan-mobile.webp" media="(max-width: 767px)" />
-  <link rel="preload" as="image" href="/assets/img/hero-registan.webp" media="(min-width: 768px)" />
+  <link rel="preload" as="image" href="/assets/img/hero-registan-mobile.webp" media="(max-width: 767px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="/assets/img/hero-registan.webp" media="(min-width: 768px)" fetchpriority="high" />
 </head>
 <body>
   <!-- Иконки (один спрайт на всю страницу) -->
@@ -63,7 +63,7 @@
       <div class="hero__media" data-hero-media>
         <picture>
           <source media="(max-width: 767px)" srcset="/assets/img/hero-registan-mobile.webp" />
-          <img src="/assets/img/hero-registan.webp" alt="Ночная площадь Регистан в Самарканде и белый BYD гида" width="1920" height="1080" fetchpriority="high" />
+          <img src="/assets/img/hero-registan.webp" alt="Ночная площадь Регистан в Самарканде и белый BYD гида" width="1600" height="900" decoding="async" fetchpriority="high" />
         </picture>
       </div>
       <div class="hero__shade" aria-hidden="true"></div>
@@ -107,38 +107,34 @@
         <div class="tours__grid" data-reveal-group>
           <article class="tour" id="tour-mountains" data-reveal>
             <div class="tour__arch">
-              <img src="/assets/img/tour-mountains-night.webp" alt="Горное озеро Урунгач в сумерках: бирюзовая вода и снежные вершины" width="1200" height="1600" loading="lazy" decoding="async" />
+              <img src="/assets/img/tour-mountains-night.webp" alt="Горное озеро Урунгач в сумерках: бирюзовая вода и снежные вершины" width="900" height="1200" loading="lazy" decoding="async" />
             </div>
             <h3 class="tour__title">Горы</h3>
             <p class="tour__text">Амирсой, Чимган и Чарвак: канатные дороги, бирюзовая вода и свежий воздух в часе от Ташкента. Поедем без спешки и остановимся там, где вам понравится.</p>
-            <p class="tour__price" data-price="tours.mountains">от … $</p>
             <a class="tour__link" data-wa-text="Здравствуйте! Хочу поехать в горы: Амирсой, Чимган, Чарвак." href="https://wa.me/998998456563" target="_blank" rel="noopener">Обсудить поездку</a>
           </article>
           <article class="tour" id="tour-samarkand" data-reveal>
             <div class="tour__arch">
-              <img src="/assets/img/tour-samarkand-night.webp" alt="Портал медресе Шердор на площади Регистан в Самарканде ночью" width="1200" height="1600" loading="lazy" decoding="async" />
+              <img src="/assets/img/tour-samarkand-night.webp" alt="Портал медресе Шердор на площади Регистан в Самарканде ночью" width="900" height="1200" loading="lazy" decoding="async" />
             </div>
             <h3 class="tour__title">Самарканд</h3>
             <p class="tour__text">Жемчужина Востока: Регистан, Шахи-Зинда и Гур-Эмир. Можно с ночёвкой, чтобы вы увидели площадь в огнях и никуда не торопились.</p>
-            <p class="tour__price" data-price="tours.samarkand">от … $</p>
             <a class="tour__link" data-wa-text="Здравствуйте! Интересует поездка в Самарканд." href="https://wa.me/998998456563" target="_blank" rel="noopener">Обсудить поездку</a>
           </article>
           <article class="tour" id="tour-bukhara" data-reveal>
             <div class="tour__arch">
-              <img src="/assets/img/tour-bukhara-night.webp" alt="Минарет Калян в Бухаре в синий час с золотой подсветкой" width="1200" height="1600" loading="lazy" decoding="async" />
+              <img src="/assets/img/tour-bukhara-night.webp" alt="Минарет Калян в Бухаре в синий час с золотой подсветкой" width="900" height="1200" loading="lazy" decoding="async" />
             </div>
             <h3 class="tour__title">Бухара</h3>
             <p class="tour__text">Древний город, где хочется идти медленно: минарет Калян, торговые купола и тихие дворики старого центра. Покажу его неспешно.</p>
-            <p class="tour__price" data-price="tours.bukhara">от … $</p>
             <a class="tour__link" data-wa-text="Здравствуйте! Интересует поездка в Бухару." href="https://wa.me/998998456563" target="_blank" rel="noopener">Обсудить поездку</a>
           </article>
           <article class="tour" id="tour-khiva" data-reveal>
             <div class="tour__arch">
-              <img src="/assets/img/tour-khiva-night.webp" alt="Ичан-Кала в Хиве вечером: минарет Кальта-Минор и стены в золотой подсветке" width="1200" height="1600" loading="lazy" decoding="async" />
+              <img src="/assets/img/tour-khiva-night.webp" alt="Ичан-Кала в Хиве вечером: минарет Кальта-Минор и стены в золотой подсветке" width="900" height="1200" loading="lazy" decoding="async" />
             </div>
             <h3 class="tour__title">Хива</h3>
             <p class="tour__text">Город-музей под открытым небом: крепостные стены Ичан-Калы, минареты и закат над глиняными крышами. Постараемся встретить здесь закат.</p>
-            <p class="tour__price" data-price="tours.khiva">от … $</p>
             <a class="tour__link" data-wa-text="Здравствуйте! Интересует поездка в Хиву." href="https://wa.me/998998456563" target="_blank" rel="noopener">Обсудить поездку</a>
           </article>
         </div>
@@ -158,15 +154,15 @@
         <ul class="services__list" data-reveal-group>
           <li class="service" data-reveal>
             <svg aria-hidden="true"><use href="#i-plane"/></svg>
-            <div><h3>Встреча в аэропорту</h3><p>Буду ждать вас в зале прилёта с табличкой, помогу с багажом и сразу отвезу в отель. После долгой дороги хочется скорее отдохнуть.</p><span class="service__price" data-price="services.airport">от … $</span></div>
+            <div><h3>Встреча в аэропорту</h3><p>Буду ждать вас в зале прилёта с табличкой, помогу с багажом и сразу отвезу в отель. После долгой дороги хочется скорее отдохнуть.</p></div>
           </li>
           <li class="service" data-reveal>
             <svg aria-hidden="true"><use href="#i-clock"/></svg>
-            <div><h3>Трансфер 24/7</h3><p>Ночной рейс или ранний поезд: приеду в любое время. Вам не придётся искать машину и волноваться, как добраться.</p><span class="service__price" data-price="services.transfer">от … $</span></div>
+            <div><h3>Трансфер 24/7</h3><p>Ночной рейс или ранний поезд: приеду в любое время. Вам не придётся искать машину и волноваться, как добраться.</p></div>
           </li>
           <li class="service" data-reveal>
             <svg aria-hidden="true"><use href="#i-city"/></svg>
-            <div><h3>Туры по Ташкенту</h3><p>Покажу город так, как показываю близким: старый город, базар Чорсу, метро и вечерний Ташкент.</p><span class="service__price" data-price="services.city">от … $</span></div>
+            <div><h3>Туры по Ташкенту</h3><p>Покажу город так, как показываю близким: старый город, базар Чорсу, метро и вечерний Ташкент.</p></div>
           </li>
           <li class="service" data-reveal>
             <svg aria-hidden="true"><use href="#i-map"/></svg>
@@ -186,7 +182,7 @@
           </li>
           <li class="service" data-reveal>
             <svg aria-hidden="true"><use href="#i-chat"/></svg>
-            <div><h3>Русский и английский</h3><p>Говорю на обоих языках и помогу объясниться в кафе, на рынке и в отеле, чтобы вы везде чувствовали себя уверенно.</p></div>
+            <div><h3>Русский, узбекский</h3><p>Могу предоставить переводчика с английского, если понадобится.</p></div>
           </li>
         </ul>
       </div>
@@ -195,9 +191,9 @@
     <!-- ============ КОМФОРТ В МАШИНЕ ============ -->
     <section class="car section" id="car" aria-labelledby="car-title">
       <div class="car__media" data-reveal data-carousel>
-        <!-- Карусель из 3 кадров, сгенерированных ИИ (Higgsfield Nano Banana 3) по фото реальной машины гида (BYD Song Plus DM-i Champion), которое предоставил Акмаль. Старый car-byd-night.webp остался на диске, не используется. -->
+        <!-- Карусель из 3 кадров, сгенерированных ИИ (Higgsfield Nano Banana 3) по фото реальной машины гида (BYD Song Plus DM-i Champion), которое предоставил Акмаль. Старый car-byd-night.webp перенесён в _originals_unused/. -->
         <div class="car__slides" data-carousel-slides>
-          <img class="car__slide" src="/assets/img/car-byd-main.webp" alt="Белый BYD Song Plus DM-i Champion гида" width="1400" height="788" decoding="async" />
+          <img class="car__slide" src="/assets/img/car-byd-main.webp" alt="Белый BYD Song Plus DM-i Champion гида" width="1400" height="788" loading="lazy" decoding="async" />
           <img class="car__slide" src="/assets/img/car-byd-interior.webp" alt="Чёрный кожаный салон BYD Song Plus" width="1400" height="788" loading="lazy" decoding="async" aria-hidden="true" />
           <img class="car__slide" src="/assets/img/car-byd-road.webp" alt="BYD Song Plus в дороге" width="1400" height="788" loading="lazy" decoding="async" aria-hidden="true" />
         </div>
@@ -210,7 +206,7 @@
       <div class="wrap car__inner">
         <div class="car__text">
           <h2 class="h2" id="car-title">Ваш&nbsp;комфорт &#8212; моя&nbsp;забота</h2>
-          <p class="section__lead">Мой белый BYD Song Plus DM-i Champion с чёрным салоном: просторно, мягкий ход, тишина в дороге. Садитесь поудобнее, всё остальное я возьму на себя.</p>
+          <p class="section__lead">Сопровождаю на автомобиле BYD Song Plus DM-i Champion. В салоне: просторно. Мягкий ход машины. Музыка или приятная беседа. Располагайтесь поудобнее, всё остальное я возьму на себя.</p>
         </div>
         <ul class="car__features" data-reveal-group>
           <li data-reveal><svg aria-hidden="true"><use href="#i-water"/></svg>Для вас всегда свежая вода</li>
@@ -263,12 +259,12 @@
     <!-- ============ КОНТАКТЫ ============ -->
     <section class="contacts section" id="contacts" aria-labelledby="contacts-title">
       <div class="contacts__bg" aria-hidden="true">
-        <img src="/assets/img/bg-tashkent-night.webp" alt="" width="1600" height="1000" loading="lazy" decoding="async" />
+        <img src="/assets/img/bg-tashkent-night.webp" alt="" width="1400" height="875" loading="lazy" decoding="async" />
       </div>
       <div class="wrap contacts__inner" data-reveal>
         <svg class="contacts__star" aria-hidden="true"><use href="#i-star"/></svg>
         <h2 class="h2" id="contacts-title">Буду рад встретить вас</h2>
-        <p class="section__lead">Напишите, когда прилетаете и куда хотите поехать, а я отвечу с маршрутом и ценой. Обычно отвечаю в течение часа. Встречу как дорогого гостя.</p>
+        <p class="section__lead">Напишите, когда прилетаете и куда хотите поехать, а я отвечу с маршрутом и ценой. Я всегда на связи. Отвечу, как только увижу сообщение. Встречу как дорогого гостя.</p>
         <a class="contacts__phone" data-contact="tel" href="tel:+998998456563"><span data-contact-text="phone">+998 99 845 65 63</span></a>
         <div class="contacts__buttons">
           <a class="btn btn--primary" data-contact="tg" href="https://t.me/Rashidbek160986mailru" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-telegram"/></svg>Telegram</a>

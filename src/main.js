@@ -1,5 +1,4 @@
-import '@fontsource-variable/unbounded';
-import '@fontsource-variable/manrope';
+import './fonts.css';
 import '@fontsource/marck-script/cyrillic-400.css';
 import './style.css';
 
