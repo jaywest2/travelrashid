@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Такой страницы нет — travelrashid</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#0b1418" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/assets/fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+  <style>
+    @font-face{font-family:"Unbounded Variable";font-weight:200 900;font-display:swap;src:url(/assets/fonts/unbounded-cyrillic.woff2) format("woff2-variations");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+    @font-face{font-family:"Unbounded Variable";font-weight:200 900;font-display:swap;src:url(/assets/fonts/unbounded-latin.woff2) format("woff2-variations");unicode-range:U+0000-00FF,U+0131,U+2000-206F,U+20AC,U+2122}
+    @font-face{font-family:"Manrope Variable";font-weight:200 800;font-display:swap;src:url(/assets/fonts/manrope-cyrillic.woff2) format("woff2-variations");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+    @font-face{font-family:"Marck Script";font-weight:400;font-display:swap;src:url(/assets/fonts/marck-script-cyrillic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+    *{box-sizing:border-box;margin:0}
+    :root{--night:#0b1418;--night-2:#12212a;--turq:#3cc6c0;--gold:#d9a84e;--sand:#ede3d1;--muted:#a9b3b0}
+    html,body{height:100%}
+    body{min-height:100svh;display:grid;place-items:center;padding:24px;color:var(--sand);font-family:"Manrope Variable",system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(ellipse 80% 60% at 50% 0%,#17323a 0%,transparent 70%),radial-gradient(ellipse 70% 50% at 50% 100%,rgba(185,87,58,.16) 0%,transparent 70%),var(--night);position:relative;overflow:hidden;text-align:center}
+    body::before{content:"";position:absolute;inset:0;background:url(/assets/img/ornament-girih.svg) center/96px 96px;opacity:.07;pointer-events:none}
+    .logo{position:absolute;top:28px;left:50%;transform:translateX(-50%);font:700 22px "Unbounded Variable","Arial Black",sans-serif;color:var(--sand);text-decoration:none;letter-spacing:-.3px}
+    .logo b{color:var(--gold);font-weight:700}
+    main{position:relative;max-width:560px}
+    .code{font:800 clamp(88px,22vw,168px)/1 "Unbounded Variable","Arial Black",sans-serif;color:var(--gold);letter-spacing:-2px;text-shadow:0 8px 40px rgba(217,168,78,.25)}
+    h1{margin-top:8px;font:400 clamp(38px,8vw,60px)/1.1 "Marck Script","Segoe Script",cursive;color:var(--sand)}
+    p{margin:18px auto 0;max-width:420px;font-size:18px;line-height:1.55;color:var(--muted)}
+    .btn{display:inline-block;margin-top:32px;padding:16px 34px;border-radius:999px;background:var(--turq);color:var(--night);font:700 16px "Manrope Variable",system-ui,sans-serif;text-decoration:none;transition:transform .2s,background .2s}
+    .btn:hover{background:#5ad8d2;transform:translateY(-2px)}
+    .btn:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+    .logo:focus-visible{outline:2px solid var(--gold);outline-offset:6px;border-radius:6px}
+  </style>
+</head>
+<body>
+  <a class="logo" href="/">travel<b>rashid</b></a>
+  <main>
+    <div class="code" aria-hidden="true">404</div>
+    <h1>Такой страницы нет</h1>
+    <p>Возможно, ссылка устарела или в адресе опечатка. Вернитесь на главную — там всё, что нужно для поездки.</p>
+    <a class="btn" href="/">На главную</a>
+  </main>
+</body>
+</html>
